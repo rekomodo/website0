@@ -7,8 +7,6 @@ ShowToc: false
 ShowReadingTime: false
 ---
 
-Hi, I'm Jair — a CS student working on full-stack and systems projects.
+hi everyone! this is my website. i'm a CS student interested in graphics, systems, formal verification and games.
 
-This site is a place to drop notes, project write-ups, and the occasional
-deep-dive. You can browse the [blog](/), or find me on
-[GitHub](https://github.com/rekomodo) and [LinkedIn](https://linkedin.com/in/jairrs).
+feel free to read the [blogs](/), or find me on [GitHub](https://github.com/rekomodo)
